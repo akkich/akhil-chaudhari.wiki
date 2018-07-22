@@ -6,7 +6,8 @@ The data which was obtained was as follows.
 
 fuel prices over the years monthly:
 
-Fuel prices over the years:											
+Fuel prices over the years:
+											
 Year	Jan	Feb	Mar	Apr	May	Jun	Jul	Aug	Sep	Oct	Nov	Dec
 												
   2010	2.622	2.549	2.693	2.788	2.796	2.657	2.628	2.636	2.594	2.699	2.726	2.885
@@ -22,7 +23,9 @@ Year	Jan	Feb	Mar	Apr	May	Jun	Jul	Aug	Sep	Oct	Nov	Dec
 
 
 fuel consumption over the years:
-Texas Natural Gas Vehicle Fuel Consumption												
+
+Texas Natural Gas Vehicle Fuel Consumption	
+											
 Year	Jan	Feb	Mar	Apr	May	Jun	Jul	Aug	Sep	Oct	Nov	Dec
 												
   2010	198	179	198	192	198	192	198	198	192	198	192	198
